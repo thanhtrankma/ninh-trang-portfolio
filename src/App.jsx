@@ -95,7 +95,7 @@ function App() {
                 className="text-xl font-bold text-gradient"
                 whileHover={{ scale: 1.05 }}
               >
-                Trang Portfolio
+                Trang Ninh
               </motion.h1>
               <div className="hidden md:flex space-x-8">
                 {[
